@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.product-details-success {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.product-image {
+  width: 300px;
+}
+
+.quantity-container {
+  display: flex;
+  align-items: center;
+}
+
+.quantity-container button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.similar-products-list {
+  display: flex;
+  padding: 0;
+}
+
+.failure-view {
+  text-align: center;
+}

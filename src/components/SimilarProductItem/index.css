@@ -1,0 +1,19 @@
+/* Write your CSS here */
+.similar-product-item {
+  list-style-type: none;
+  margin-right: 16px;
+  width: 200px;
+}
+
+.similar-product-image {
+  width: 100%;
+}
+
+.similar-product-title {
+  font-size: 14px;
+  color: #171f46;
+}
+
+.similar-product-price {
+  font-weight: bold;
+}
